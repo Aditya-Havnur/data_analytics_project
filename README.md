@@ -10,12 +10,21 @@ Key Analytical Areas
 Developed SQL-based analyses covering:
 
 Cumulative Analysis: Evaluated cumulative business performance and growth trends over time.
+
 Time-Based Analysis: Analyzed trends and performance across different time periods.
+
 Performance Analysis: Assessed business performance across products and customers.
+
 Part-to-Whole Analysis: Examined the contribution of individual categories and segments to overall business performance.
+
 Ranking Analysis: Ranked products and customers based on key business metrics.
+
 Reports Developed
+
 Product Report: Consolidated product-level metrics and performance insights to help BI teams evaluate product performance.
+
 Customer Report: Provided customer-level metrics and behavioral insights to support customer segmentation and further analysis.
+
 Business Value
+
 The analytical layer transforms structured data from the data warehouse into meaningful business insights. The resulting product and customer reports provide BI teams with a foundation for building dashboards, conducting deeper analysis, identifying trends, and supporting strategic business decisions.
