@@ -1,5 +1,7 @@
 Advanced Data Analytics Project – Data Warehouse
+
 Project Overview
+
 This project is an extension of an end-to-end Data Warehouse project, built using the Medallion Architecture. Following the development of the data warehouse, analytical queries were designed to extract meaningful business insights from the structured data.
 
 The project focuses on analyzing business performance across key dimensions, including facts, products, and customers, to support Business Intelligence (BI) teams in further analysis and data-driven decision-making.
